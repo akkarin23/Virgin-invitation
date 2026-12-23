@@ -1,0 +1,306 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Virgin Voyage, On the House | Comp$ Rewards</title>
+  <meta name="claude:search" content="An animated digital invitation for a 2027 cruise offer. Visitors tap a gold wax seal to open a navy envelope, then scroll through an arched photo hero with a countdown, a swipeable row of thirteen sailing cards, onboard perks and a pulsing call-to-action button. Navy, gold and cream art deco styling, like an event e-vite or gala invitation page.">
+  <meta name="description" content="You are cordially invited: thirteen adults-only Virgin Voyages sailings, March to July 2027, offered on the house to Comp$ Rewards members.">
+  <meta name="theme-color" content="#071b30">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Your Virgin Voyage, On the House">
+  <meta property="og:description" content="Thirteen adults-only Virgin Voyages sailings, March to July 2027, for Comp$ Rewards members.">
+  <meta property="og:image" content="assets/img/share-card.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/favicon.png">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/Cinzel-SemiBold.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+  <!-- Opening envelope -->
+  <div class="gate" id="gate" aria-hidden="false">
+    <div class="gate__paper"></div>
+    <div class="gate__flap gate__flap--bottom"></div>
+    <div class="gate__flap gate__flap--top"></div>
+    <div class="gate__inner">
+      <p class="gate__kicker">An invitation for you</p>
+      <button class="seal" id="openBtn" type="button" aria-label="Open your invitation" disabled>
+        <span class="seal__ring"></span><span class="seal__text">C$</span>
+      </button>
+      <p class="gate__hint" id="gateHint">Preparing your invitation</p>
+    </div>
+    <div class="gate__brand">
+      <img src="assets/img/coth-logo-gold.png" alt="Comps On The House" width="560" height="340">
+      <p>COMP$ REWARDS</p>
+    </div>
+  </div>
+
+  <canvas class="sparkles" id="sparkles" aria-hidden="true"></canvas>
+
+  <main id="main">
+    <!-- Hero -->
+    <section class="hero" aria-label="Your Virgin Voyage, On the House">
+      <span class="corner corner--tl"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M1 69V1h68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M6 64V6h58" fill="none" stroke="currentColor" stroke-width=".6"/>
+<path d="M6 34a28 28 0 0 1 28-28" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 24a18 18 0 0 1 18-18" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 6l18 18M6 6l9 22M6 6l22 9" stroke="currentColor" stroke-width=".6"/>
+<path d="M44 20l4 4-4 4-4-4z" fill="currentColor"/></svg></span><span class="corner corner--tr"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M1 69V1h68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M6 64V6h58" fill="none" stroke="currentColor" stroke-width=".6"/>
+<path d="M6 34a28 28 0 0 1 28-28" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 24a18 18 0 0 1 18-18" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 6l18 18M6 6l9 22M6 6l22 9" stroke="currentColor" stroke-width=".6"/>
+<path d="M44 20l4 4-4 4-4-4z" fill="currentColor"/></svg></span>
+      <span class="corner corner--bl"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M1 69V1h68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M6 64V6h58" fill="none" stroke="currentColor" stroke-width=".6"/>
+<path d="M6 34a28 28 0 0 1 28-28" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 24a18 18 0 0 1 18-18" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 6l18 18M6 6l9 22M6 6l22 9" stroke="currentColor" stroke-width=".6"/>
+<path d="M44 20l4 4-4 4-4-4z" fill="currentColor"/></svg></span><span class="corner corner--br"><svg viewBox="0 0 70 70" aria-hidden="true"><path d="M1 69V1h68" fill="none" stroke="currentColor" stroke-width="1.2"/>
+<path d="M6 64V6h58" fill="none" stroke="currentColor" stroke-width=".6"/>
+<path d="M6 34a28 28 0 0 1 28-28" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 24a18 18 0 0 1 18-18" fill="none" stroke="currentColor" stroke-width=".8"/>
+<path d="M6 6l18 18M6 6l9 22M6 6l22 9" stroke="currentColor" stroke-width=".6"/>
+<path d="M44 20l4 4-4 4-4-4z" fill="currentColor"/></svg></span>
+      <div class="arch">
+        <div class="arch__slides">
+            <img src="assets/img/hero-saranda.webp" alt="" width="600" height="800" fetchpriority="high">
+            <img src="assets/img/hero-rome.webp" alt="" width="600" height="800" loading="lazy">
+            <img src="assets/img/hero-ocho-rios.webp" alt="" width="600" height="800" loading="lazy">
+            <img src="assets/img/hero-alaska.webp" alt="" width="600" height="800" loading="lazy">
+            <img src="assets/img/hero-curacao.webp" alt="" width="600" height="800" loading="lazy">
+        </div>
+        <div class="arch__shade"></div>
+        <img class="arch__logo" src="assets/img/coth-logo-gold.png" alt="Comps On The House" width="560" height="340">
+      </div>
+      <div class="hero__text">
+        <p class="kicker rise" style="--d:150ms">You are cordially invited</p>
+        <h1 class="rise" style="--d:300ms">Your Virgin Voyage,<span class="gold-text">On the House</span></h1>
+        <p class="hero__lead rise" style="--d:450ms">Thirteen hand-picked, adults-only sailings from March to July 2027, from turquoise Caribbean coves to Alaska's glaciers and the Mediterranean.</p>
+        <p class="hero__regions rise" style="--d:600ms">Caribbean · Mediterranean · Alaska</p>
+        <div class="countdown rise" style="--d:750ms" aria-live="off">
+          <p class="countdown__label">First sailing sets off in</p>
+          <div class="countdown__row" id="countdown">
+            <span><b data-u="d">--</b><i>Days</i></span>
+            <span><b data-u="h">--</b><i>Hours</i></span>
+            <span><b data-u="m">--</b><i>Minutes</i></span>
+            <span><b data-u="s">--</b><i>Seconds</i></span>
+          </div>
+        </div>
+        <a class="scroll-cue rise" style="--d:900ms" href="#voyages">Discover the voyages</a>
+      </div>
+    </section>
+
+    <!-- Voyages -->
+    <section class="voyages" id="voyages" aria-labelledby="voyagesTitle">
+      <div class="section-head reveal">
+        <h2 id="voyagesTitle"><span>The 2027</span><span>Voyages</span></h2>
+        <span class="rule"></span>
+        <p>Four ships, thirteen departures. Swipe to see them all.</p>
+      </div>
+      <div class="rail">
+        <button class="rail__btn rail__btn--prev" type="button" aria-label="Previous voyages">&#8249;</button>
+        <ol class="rail__list" id="rail" aria-label="Thirteen sailings: scroll sideways for all">
+        <li class="voyage reveal" style="--d:0ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/01-ocho-rios.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">01</span></div>
+            <figcaption>
+              <p class="voyage__date">March 7–13, 2027 <span>· 6 nights</span></p>
+              <h3>Western Caribbean &amp; Bimini Beach Club</h3>
+              <p class="voyage__ship">Resilient Lady · Roundtrip from Miami</p>
+              <p class="voyage__ports">Bimini · Ocho Rios · Grand Cayman</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:90ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/02-magens-bay.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">02</span></div>
+            <figcaption>
+              <p class="voyage__date">March 19–27, 2027 <span>· 8 nights</span></p>
+              <h3>Southern Caribbean</h3>
+              <p class="voyage__ship">Valiant Lady · Roundtrip from San Juan</p>
+              <p class="voyage__ports">St. Thomas · Barbados · St. Vincent · Dominica · St. Maarten</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:180ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/03-grand-cayman.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">03</span></div>
+            <figcaption>
+              <p class="voyage__date">March 29–April 3, 2027 <span>· 5 nights</span></p>
+              <h3>Grand Cayman &amp; Bimini Beach Club</h3>
+              <p class="voyage__ship">Scarlet Lady · Roundtrip from Miami</p>
+              <p class="voyage__ports">Grand Cayman · The Beach Club at Bimini</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:0ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/04-curacao.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">04</span></div>
+            <figcaption>
+              <p class="voyage__date">April 3–10, 2027 <span>· 7 nights</span></p>
+              <h3>Southern Caribbean &amp; Aruban Nights</h3>
+              <p class="voyage__ship">Valiant Lady · Roundtrip from San Juan</p>
+              <p class="voyage__ports">Aruba · Curaçao · Martinique · St. Kitts</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:90ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/05-key-west.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">05</span></div>
+            <figcaption>
+              <p class="voyage__date">April 4–11, 2027 <span>· 7 nights</span></p>
+              <h3>Key West, Jamaica &amp; Grand Cayman</h3>
+              <p class="voyage__ship">Resilient Lady · Roundtrip from Miami</p>
+              <p class="voyage__ports">Key West · Ocho Rios · Grand Cayman · The Beach Club at Bimini</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:180ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/06-cabo-san-lucas.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">06</span></div>
+            <figcaption>
+              <p class="voyage__date">April 11–18, 2027 <span>· 7 nights</span></p>
+              <h3>Mexican Riviera</h3>
+              <p class="voyage__ship">Brilliant Lady · Roundtrip from Los Angeles</p>
+              <p class="voyage__ports">Cabo San Lucas · Mazatlán · Puerto Vallarta</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:0ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/07-rome.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">07</span></div>
+            <figcaption>
+              <p class="voyage__date">May 8–16, 2027 <span>· 8 nights</span></p>
+              <h3>Mediterranean Highlights</h3>
+              <p class="voyage__ship">Scarlet Lady · Barcelona to Athens</p>
+              <p class="voyage__ports">Corsica · Rome · Amalfi Coast · Sicily · Mykonos</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:90ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/08-seven-mile-beach.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">08</span></div>
+            <figcaption>
+              <p class="voyage__date">May 10–15, 2027 <span>· 5 nights</span></p>
+              <h3>Grand Cayman &amp; Bimini Beach Club</h3>
+              <p class="voyage__ship">Valiant Lady · Roundtrip from Miami</p>
+              <p class="voyage__ports">Grand Cayman · The Beach Club at Bimini</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:180ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/09-positano.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">09</span></div>
+            <figcaption>
+              <p class="voyage__date">May 23–30, 2027 <span>· 7 nights</span></p>
+              <h3>French Riviera, Rome &amp; the Amalfi Coast</h3>
+              <p class="voyage__ship">Resilient Lady · Roundtrip from Barcelona</p>
+              <p class="voyage__ports">Nice · Rome · Amalfi Coast · Sicily · Palma de Mallorca</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:0ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/10-alaska.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">10</span></div>
+            <figcaption>
+              <p class="voyage__date">May 27–June 3, 2027 <span>· 7 nights</span></p>
+              <h3>Alaska: Inside Passage &amp; Glacial Fjords</h3>
+              <p class="voyage__ship">Brilliant Lady · Roundtrip from Seattle</p>
+              <p class="voyage__ports">Ketchikan · Sitka · Dawes Glacier · Victoria</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:90ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/11-saranda.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">11</span></div>
+            <figcaption>
+              <p class="voyage__date">June 20–27, 2027 <span>· 7 nights</span></p>
+              <h3>The Adriatic, Albania &amp; Greece</h3>
+              <p class="voyage__ship">Scarlet Lady · Roundtrip from Athens</p>
+              <p class="voyage__ports">Dubrovnik · Kotor · Sarandë · Mykonos</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:180ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/12-cinque-terre.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">12</span></div>
+            <figcaption>
+              <p class="voyage__date">July 4–11, 2027 <span>· 7 nights</span></p>
+              <h3>Cinque Terre, Rome &amp; Corsica</h3>
+              <p class="voyage__ship">Resilient Lady · Roundtrip from Barcelona</p>
+              <p class="voyage__ports">Cinque Terre · Rome · Corsica · Provence · Palma de Mallorca</p>
+            </figcaption>
+          </figure>
+        </li>
+        <li class="voyage reveal" style="--d:0ms">
+          <figure>
+            <div class="voyage__img"><img src="assets/img/13-ibiza.webp" alt="" loading="lazy" width="800" height="560"><span class="voyage__no">13</span></div>
+            <figcaption>
+              <p class="voyage__date">July 11–18, 2027 <span>· 7 nights</span></p>
+              <h3>Riviera Days &amp; Ibiza Nights</h3>
+              <p class="voyage__ship">Resilient Lady · Roundtrip from Barcelona</p>
+              <p class="voyage__ports">Cannes · Provence · Valencia · Ibiza overnight</p>
+            </figcaption>
+          </figure>
+        </li>
+        </ol>
+        <button class="rail__btn rail__btn--next" type="button" aria-label="Next voyages">&#8250;</button>
+      </div>
+    </section>
+
+    <!-- Life onboard -->
+    <section class="onboard" aria-labelledby="onboardTitle">
+      <div class="onboard__head reveal">
+        <svg class="sunburst" viewBox="0 0 200 100" aria-hidden="true">
+          <path d="M10 100a90 90 0 0 1 180 0" fill="none" stroke="currentColor" stroke-width="1"/>
+          <path d="M40 100a60 60 0 0 1 120 0" fill="none" stroke="currentColor" stroke-width="1"/>
+          <g stroke="currentColor" stroke-width=".8">
+            <path d="M100 100V12"/><path d="M100 100L37 37"/><path d="M100 100L163 37"/><path d="M100 100L18 66"/><path d="M100 100L182 66"/>
+            <path d="M100 100L66 18"/><path d="M100 100L134 18"/>
+          </g>
+        </svg>
+        <h2 id="onboardTitle">Life Onboard</h2>
+        <p class="kicker">Grown-up luxury at sea</p>
+      </div>
+      <ol class="perks">
+        <li class="perk reveal"><span class="perk__fig"><b data-count="18">18</b>+</span><p><strong>Adults only.</strong> Every ship, every sailing. A true grown-up escape.</p></li>
+        <li class="perk reveal"><span class="perk__fig"><b data-count="20">20</b>+</span><p><strong>Restaurants included.</strong> Every restaurant onboard is part of your voyage. No buffets, no surcharges.</p></li>
+        <li class="perk reveal"><span class="perk__fig perk__fig--word">Sip</span><p><strong>Essential drinks included.</strong> Still and sparkling water, sodas, juices, tea and drip coffee.</p></li>
+        <li class="perk reveal"><span class="perk__fig perk__fig--word">Wi-Fi</span><p><strong>Shows and fitness included.</strong> Basic Wi-Fi, live entertainment and group fitness classes.</p></li>
+      </ol>
+    </section>
+
+    <!-- Offer -->
+    <section class="offer reveal" aria-labelledby="offerTitle">
+      <p class="kicker">Your complimentary offer</p>
+      <h2 id="offerTitle">Reserved for<br>Comp$ Rewards members</h2>
+      <p>Your cruise offer is extended on the house, based on double occupancy. Only deposits, port charges, taxes and fees are paid directly to the cruise line.</p>
+    </section>
+
+    <!-- Tagline -->
+    <section class="tagline" aria-label="Travel Once. Earn Twice.">
+      <h2 class="reveal"><span>Travel Once.</span><span class="gold-text">Earn Twice.</span></h2>
+      <p class="reveal">Space is limited. Tell us your favorite sailing and we'll match you with the right voyage.</p>
+    </section>
+
+    <!-- Call to action -->
+    <section class="rsvp" id="rsvp" aria-labelledby="rsvpTitle">
+      <h2 id="rsvpTitle" class="reveal">Your Voyage Awaits</h2>
+      <a class="cta reveal" href="https://compsonthehouse.com/rewards" target="_blank" rel="noopener">Express Your Interest</a>
+      <ul class="links reveal">
+        <li><a href="https://compsonthehouse.com/" target="_blank" rel="noopener">Website</a></li>
+        <li><a href="https://www.facebook.com/CompsOnTheHouseOfficial" target="_blank" rel="noopener">Facebook</a></li>
+        <li><a href="https://www.youtube.com/watch?v=uY6Mezzo-q4" target="_blank" rel="noopener">YouTube</a></li>
+      </ul>
+      <img class="rsvp__logo reveal" src="assets/img/coth-logo-gold.png" alt="Comps On The House" width="560" height="340" loading="lazy">
+      <p class="fine">Offers are non-transferable, subject to availability and final approval by the cruise line. Guests are responsible for any applicable deposits, charges, taxes and government fees imposed by the cruise line. Cabin category and eligibility are subject to play, availability, approval and additional terms. All Virgin Voyages guests must be 18 or older. Included drinks are non-alcoholic; beer, wine and cocktails are available for purchase. Once confirmation is received, required payment must be completed within 48 hours to avoid automatic cancellation for nonpayment. Dates, itineraries and ports may change. Pictures are for illustration.</p>
+    </section>
+  </main>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
