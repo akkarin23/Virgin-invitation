@@ -246,7 +246,7 @@ section { padding: 5rem 0; }
 }
 
 /* ---------- diamond seal ---------- */
-.seal__gem { position: relative; display: block; margin: 0 auto; width: 60px; height: auto; color: var(--navy); filter: drop-shadow(0 1px 0 rgba(255,240,205,.45)); }
+.seal__gem { position: relative; display: block; margin: 0 auto; width: 44px; height: auto; color: var(--navy); filter: drop-shadow(0 1px 0 rgba(255,240,205,.45)); }
 .seal { overflow: hidden; }
 .seal__glint {
   position: absolute; top: -20%; left: -60%; width: 40%; height: 140%; transform: rotate(25deg);
@@ -257,7 +257,7 @@ section { padding: 5rem 0; }
 
 /* ---------- 30-day balcony privilege ---------- */
 .privilege {
-  margin: 2.2rem auto 0; padding: 1.6rem 1.2rem 1.5rem; max-width: 30rem; position: relative;
+  margin: 2.4rem auto 0; padding: 2rem 1.2rem 1.9rem; max-width: 34rem; position: relative;
   border-top: 1px solid rgba(198,161,91,.6); border-bottom: 1px solid rgba(198,161,91,.6);
   background: linear-gradient(90deg, transparent, rgba(198,161,91,.12), transparent);
 }
@@ -265,7 +265,7 @@ section { padding: 5rem 0; }
   content: ""; position: absolute; left: 50%; width: 10px; height: 10px; background: var(--gold); transform: translateX(-50%) rotate(45deg);
 }
 .privilege::before { top: -5.5px; } .privilege::after { bottom: -5.5px; }
-.privilege__title { font-family: var(--serif); font-weight: 700; font-size: clamp(1.6rem, 6vw, 2.2rem); line-height: 1.15; margin: .7rem 0 .4rem; color: var(--cream); }
+.privilege__title { font-family: var(--serif); font-weight: 700; font-size: clamp(2.1rem, 8.5vw, 3rem); line-height: 1.1; margin: .8rem 0 .5rem; color: var(--cream); }
 .privilege__title .gold-text { font-size: 1.05em; }
-.offer .privilege__sub { font-family: var(--serif); color: #e6ddcc; margin: 0; font-size: 1.05rem; }
-.cta-note { font-family: var(--serif); color: var(--gold-l); font-size: 1.08rem; max-width: 26rem; margin: 0 auto 1.4rem; }
+.offer .privilege__sub { font-family: var(--serif); color: var(--gold-l); margin: 0; font-size: clamp(1.15rem, 4.2vw, 1.35rem); }
+.cta-note { font-family: var(--serif); color: var(--gold-l); font-size: 1.25rem; max-width: 26rem; margin: 0 auto 1.4rem; }
