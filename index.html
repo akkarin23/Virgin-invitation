@@ -28,7 +28,16 @@
     <div class="gate__inner">
       <p class="gate__kicker">An invitation for you</p>
       <button class="seal" id="openBtn" type="button" aria-label="Open your invitation" disabled>
-        <span class="seal__ring"></span><span class="seal__text">C$</span>
+        <span class="seal__ring"></span>
+        <svg class="seal__gem" viewBox="0 0 100 80" aria-hidden="true">
+          <g fill="none" stroke="currentColor" stroke-width="4.2" stroke-linejoin="round" stroke-linecap="round">
+            <path d="M22 9H78L95 30L50 75L5 30Z"/>
+            <path d="M5 30H95"/>
+            <path d="M22 9L34 30L50 9L66 30L78 9"/>
+            <path d="M34 30L50 75L66 30"/>
+          </g>
+        </svg>
+        <span class="seal__glint" aria-hidden="true"></span>
       </button>
       <p class="gate__hint" id="gateHint">Preparing your invitation</p>
     </div>
@@ -279,6 +288,11 @@
       <p class="kicker">Your complimentary offer</p>
       <h2 id="offerTitle">Reserved for<br>Comp$ Rewards members</h2>
       <p>Your cruise offer is extended on the house, based on double occupancy. Only deposits, port charges, taxes and fees are paid directly to the cruise line.</p>
+      <div class="privilege">
+        <p class="kicker">An added privilege</p>
+        <p class="privilege__title">Book within 30 days<span class="gold-text">and enjoy a balcony</span></p>
+        <p class="privilege__sub">on any of your Virgin Voyages offers.</p>
+      </div>
     </section>
 
     <!-- Tagline -->
@@ -290,6 +304,7 @@
     <!-- Call to action -->
     <section class="rsvp" id="rsvp" aria-labelledby="rsvpTitle">
       <h2 id="rsvpTitle" class="reveal">Your Voyage Awaits</h2>
+      <p class="cta-note reveal">Book within 30 days and enjoy a balcony on any of your offers.</p>
       <a class="cta reveal" href="https://compsonthehouse.com/rewards" target="_blank" rel="noopener">Express Your Interest</a>
       <ul class="links reveal">
         <li><a href="https://compsonthehouse.com/" target="_blank" rel="noopener">Website</a></li>
@@ -297,7 +312,7 @@
         <li><a href="https://www.youtube.com/watch?v=uY6Mezzo-q4" target="_blank" rel="noopener">YouTube</a></li>
       </ul>
       <img class="rsvp__logo reveal" src="assets/img/coth-logo-gold.png" alt="Comps On The House" width="560" height="340" loading="lazy">
-      <p class="fine">Offers are non-transferable, subject to availability and final approval by the cruise line. Guests are responsible for any applicable deposits, charges, taxes and government fees imposed by the cruise line. Cabin category and eligibility are subject to play, availability, approval and additional terms. All Virgin Voyages guests must be 18 or older. Included drinks are non-alcoholic; beer, wine and cocktails are available for purchase. Once confirmation is received, required payment must be completed within 48 hours to avoid automatic cancellation for nonpayment. Dates, itineraries and ports may change. Pictures are for illustration.</p>
+      <p class="fine">Offers are non-transferable, subject to availability and final approval by the cruise line. Guests are responsible for any applicable deposits, charges, taxes and government fees imposed by the cruise line. Cabin category and eligibility are subject to play, availability, approval and additional terms. Balcony staterooms are subject to availability. All Virgin Voyages guests must be 18 or older. Included drinks are non-alcoholic; beer, wine and cocktails are available for purchase. Once confirmation is received, required payment must be completed within 48 hours to avoid automatic cancellation for nonpayment. Dates, itineraries and ports may change. Pictures are for illustration.</p>
     </section>
   </main>
 
